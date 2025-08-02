@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Editar Alumno</h2>
+<form method="POST">
+    Nombre: <input type="text" name="nombre" value="{{ alumno[1] }}"><br>
+    Apellido: <input type="text" name="apellido" value="{{ alumno[2] }}"><br>
+    Edad: <input type="number" name="edad" value="{{ alumno[3] }}"><br>
+    <input type="submit" value="Actualizar">
+</form>
+<a href="/">Volver</a>
+{% endblock %}

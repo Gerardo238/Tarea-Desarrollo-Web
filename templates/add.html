@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Agregar Alumno</h2>
+<form method="POST">
+    Nombre: <input type="text" name="nombre"><br>
+    Apellido: <input type="text" name="apellido"><br>
+    Edad: <input type="number" name="edad"><br>
+    <input type="submit" value="Guardar">
+</form>
+<a href="/">Volver</a>
+{% endblock %}
